@@ -15,7 +15,7 @@
 * [d3-js Chat en Gitter](https://gitter.im/d3/d3)
 * d3-js Canal IRC `#d3.js` en [irc.freenode.net](https://irc.freenode.net)
 
-### Translations (Unofficial)
+### Traducciones (No oficiales)
 
 * [한국어](/zziuni/d3/wiki)
 * [日本語](/d3/d3/wiki/JP-Home)
