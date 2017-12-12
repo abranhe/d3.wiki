@@ -49,6 +49,7 @@
 * [Zoom](https://github.com/d3/d3/blob/master/API.md#zooming-d3-zoom)
 
 ### Traducciones (No oficiales)
+- [Español](19cah/d3/wiki)
 - [中文手册 (v4)](https://github.com/tianxuzhang/d3.v4-API-Translation) [(v3)](https://github.com/d3/d3/wiki/API--%E4%B8%AD%E6%96%87%E6%89%8B%E5%86%8C)
 - [한국어](/zziuni/d3/wiki)
 - [日本語](/mbostock/d3/wiki/JP-Home)
@@ -57,4 +58,4 @@
 - [Türkçe](/ahmetkurnaz/d3/wiki)
 - [Indonesian](/widiantonugroho/d3/wiki)
 - [Português](/jeanbauer/d3/wiki)
-- [Español](19cah/d3/wiki)
+
