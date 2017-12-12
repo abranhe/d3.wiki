@@ -88,13 +88,13 @@ import {geoPatterson} from "d3-geo-projection";
 
 Si está utilizando un paquete, asegúrese de que su paquete esté configurado para consumir el punto de entrada `modules` en el paquete.json. Consulte la página web [Resolver `mainFields`](https://webpack.js.org/configuration/resolve/#resolve-mainfields), por ejemplo.
 
-## Desarrollo local
+## Desarrollo local (Test local)
 
 Los navegadores imponen estrictos permisos de seguridad para evitar que lea archivos del sistema de archivos local. Para desarrollar localmente, debe ejecutar un servidor web local en lugar de usar `file: // ....`. Se recomienda node [http-server](https://www.npmjs.com/package/http-server). Instalar:
 
 `npm install -g http-server` o `sudo npm install --global http-server`
 
-Para correrlo:
+Para ejecutar:
 
 ```
 http-server & 
