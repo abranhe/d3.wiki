@@ -1,10 +1,12 @@
 [[[https://d3js.org/logo.svg|alt="D3js Logo"|height=210px|width=210px]]](https://d3js.org)
 
-Documentos controlados por Datos (Data-Driven Documents)
-=====================
+# Documentos controlados por Datos 
 
+#### D3(Data-Driven Documents)
 
-- [[Casa]]
+---
+
+- [[Pagina Principal]]
 - [[Galeria]]
 - [Ejemplos](https://bl.ocks.org/mbostock)
 - [[Tutoriales]]
@@ -48,7 +50,7 @@ Documentos controlados por Datos (Data-Driven Documents)
 * [Diagrams de Voronoi](https://github.com/d3/d3/blob/master/API.md#voronoi-diagrams-d3-voronoi)
 * [Zoom](https://github.com/d3/d3/blob/master/API.md#zooming-d3-zoom)
 
-### Traducciones (No officiales)
+### Traducciones (No oficiales)
 - [中文手册 (v4)](https://github.com/tianxuzhang/d3.v4-API-Translation) [(v3)](https://github.com/d3/d3/wiki/API--%E4%B8%AD%E6%96%87%E6%89%8B%E5%86%8C)
 - [한국어](/zziuni/d3/wiki)
 - [日本語](/mbostock/d3/wiki/JP-Home)
