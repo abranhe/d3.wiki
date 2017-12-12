@@ -4,11 +4,11 @@
 
 ### D3(Data-Driven Documents)
 
-- [[Pagina Principal]]
-- [[Galeria]]
+- [Pagina Principal](https://github.com/d3/d3/wiki/Home)
+- [Galeria](https://github.com/d3/d3/wiki/Gallery)
 - [Ejemplos](https://bl.ocks.org/mbostock)
-- [[Tutoriales]]
-- [[Complementos]]
+- [Tutoriales](https://github.com/d3/d3/wiki/Tutorials)
+- [Complementos](https://github.com/d3/d3/wiki/Plugins)
 
 ### Ayuda
 - [Stack Overflow](https://stackoverflow.com/questions/tagged/d3.js)
