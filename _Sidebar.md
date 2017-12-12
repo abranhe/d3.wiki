@@ -2,9 +2,7 @@
 
 # Documentos controlados por Datos 
 
-#### D3(Data-Driven Documents)
-
----
+### D3(Data-Driven Documents)
 
 - [[Pagina Principal]]
 - [[Galeria]]
