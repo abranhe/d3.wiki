@@ -13,7 +13,7 @@
 * [d3-js Grupo de Google Plus](http://groups.google.com/group/d3-js)
 * [d3-js Canal de Slack](https://d3js.slack.com) ([Invite](https://d3-slackin.herokuapp.com/))
 * [d3-js Chat en Gitter](https://gitter.im/d3/d3)
-* d3-js IRC Channel => #d3.js on irc.freenode.net
+* d3-js Canal IRC `#d3.js` en [irc.freenode.net](https://irc.freenode.net)
 
 ### Translations (Unofficial)
 
