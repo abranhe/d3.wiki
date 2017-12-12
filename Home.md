@@ -16,7 +16,7 @@
 * d3-js Canal IRC `#d3.js` en [irc.freenode.net](https://irc.freenode.net)
 
 ### Traducciones (No oficiales)
-
+* [English](/d3/d3/wiki)
 * [한국어](/zziuni/d3/wiki)
 * [日本語](/d3/d3/wiki/JP-Home)
 * [中文手册](API--%E4%B8%AD%E6%96%87%E6%89%8B%E5%86%8C)
