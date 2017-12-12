@@ -17,6 +17,7 @@
 
 ### Traducciones (No oficiales)
 * [English](/d3/d3/wiki)
+* [Español](/19cah/d3/wiki)
 * [한국어](/zziuni/d3/wiki)
 * [日本語](/d3/d3/wiki/JP-Home)
 * [中文手册](API--%E4%B8%AD%E6%96%87%E6%89%8B%E5%86%8C)
@@ -27,7 +28,6 @@
 * [Türkçe](/ahmetkurnaz/d3/wiki)
 * [Indonesian](/widiantonugroho/d3/wiki)
 * [Português](/jeanbauer/d3/wiki)
-* [Español](/19cah/d3/wiki)
 
 ## Instalando
 
