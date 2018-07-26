@@ -17,7 +17,7 @@
 
 ### Traducciones (No oficiales)
 * [English](/d3/d3/wiki)
-* [Español](/19cah/d3/wiki)
+* [Español](/abranhe/d3/wiki)
 * [한국어](/zziuni/d3/wiki)
 * [日本語](/d3/d3/wiki/JP-Home)
 * [中文手册](API--%E4%B8%AD%E6%96%87%E6%89%8B%E5%86%8C)
@@ -97,7 +97,7 @@ Los navegadores imponen estrictos permisos de seguridad para evitar que lea arch
 Para ejecutar:
 
 ```
-http-server & 
+http-server
 ```
 
 Esto iniciará el servidor en <http://localhost:8080> del directorio donde este trabajando.
